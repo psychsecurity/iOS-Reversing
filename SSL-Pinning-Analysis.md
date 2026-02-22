@@ -1,5 +1,5 @@
 I am a security engineer tasked to perform a comprehensive SSL pinning bypass analysis and API endpoint discovery on my mobile app disassembly at the following location: 
-<path>
+path
 
 OBJECTIVE:  
 Identify SSL pinning validation logic and propose bypass patches with strict preference for the most surgical, lowest-side-effect loop-entry patch points. Also extract API surface (endpoints/domains/auth artifacts).
